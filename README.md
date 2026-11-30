@@ -61,16 +61,6 @@ install.packages(c("tidyverse", "ggpubr", "patchwork", "scales", "rmarkdown"))
 3. Click **Knit**. The figures will be saved in `figures/`.
 
 
-## Figures
-
-| Figure | Content | Output file |
-|---|---|---|
-| Figure 1 | Number of ERV loci and domain hits per species (figure assembled in Canva) | — |
-| Figure 2 | Coverage distribution of all hits (A) and per domain type (B) | `poster1_fig2_*` |
-| Figure 3 | Fraction of highly preserved hits (≥70% coverage) per domain type | `poster1_fig3_*` |
-| Figure 4A | Effect size per domain type (Cliff's delta, 95% bootstrap CI) | `poster1_fig4a_cliff_lollipop.*` |
-| Figure 4B | Difference in highly preserved hits, mouse minus human (percentage points) | `poster1_fig4b_shift_map.*` |
-
 ## Bibliography
 
 * The references cited in the poster are listed in [`bibliography.pdf`](bibliography.pdf).
