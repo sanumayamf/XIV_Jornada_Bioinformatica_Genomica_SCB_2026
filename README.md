@@ -63,7 +63,12 @@ install.packages(c("tidyverse", "ggpubr", "patchwork", "scales", "rmarkdown"))
 
 ## Bibliography
 
-* The references cited in the poster are listed in [`bibliography.pdf`](bibliography.pdf).
+* <sup>1</sup> Montserrat-Ayuso T, Pujol A, Esteve-Codina A. A comprehensive annotation of conserved protein domains in human endogenous retroviruses. NAR Genom Bioinform. 2026;8(1):lqag013. doi: 10.1093/nargab/lqag013.
+* <sup>2</sup> Griffiths DJ. Endogenous retroviruses in the human genome sequence. Genome Biol. 2001 Jun 5;2(6):reviews1017.1. doi: 10.1186/gb-2001-2-6-reviews1017.
+* <sup>3</sup> Chen C, Cui Y, Wang S, Yang Y, Liu Z, Jin S, et al. Human endogenous retroviruses and diseases. MedComm (2020). 2025 Nov 2;6(11):e70452. doi: 10.1002/mco2.70452.
+* <sup>4</sup> Stoye JP. Endogenous retroviruses: still active after all these years? Curr Biol. 2001 Nov 13;11(22):R914-6. doi: 10.1016/s0960-9822(01)00553-x.
+* <sup>5</sup> Vargiu L, Rodriguez-Tomé P, Sperber GO, Cadeddu M, Grandi N, Blikstad V, et al. Classification and characterization of human endogenous retroviruses; mosaic forms are common. Retrovirology. 2016 Jan 22;13:7. doi: 10.1186/s12977-015-0232-y.
+* <sup>6</sup> Stocking C, Kozak CA. Murine endogenous retroviruses. Cell Mol Life Sci. 2008 Nov;65(21):3383-98. doi: 10.1007/s00018-008-8497-0.
 
 ## Authors
 Sanu Maya Montalbán Ferrer<sup>1,5</sup>, Maitane Ostolaza Etxebeste<sup>1,5</sup>, Aurora Pujol<sup>2,3,4</sup>, Anna Esteve Codina<sup>5,6</sup> & Tomàs Montserrat Ayuso<sup>1,5,6</sup>
